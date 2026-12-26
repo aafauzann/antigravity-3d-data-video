@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Antigravity 3D Data Video Manifest",
+  "type": "object",
+  "required": [
+    "title",
+    "aspect_ratio",
+    "scenes"
+  ],
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "aspect_ratio": {
+      "type": "string",
+      "const": "9:16"
+    },
+    "hud": {
+      "type": "object",
+      "properties": {
+        "scale_unit": {
+          "type": "string"
+        },
+        "cumulative_label": {
+          "type": "string"
+        },
+        "cumulative_unit": {
+          "type": "string"
+        }
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "duration_sec",
+          "visual_mode",
+          "narration"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "duration_sec": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "scale_value": {
+            "type": "number"
+          },
+          "cumulative_value": {
+            "type": "number"
+          },
+          "visual_mode": {
+            "type": "string",
+            "enum": [
+              "diorama",
+              "cross_section",
+              "map",
+              "donut_chart",
+              "bar_chart",
+              "stat_card",
+              "poll_abc",
+              "outro"
+            ]
+          },
+          "narration": {
+            "type": "string"
+          },
+          "caption": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

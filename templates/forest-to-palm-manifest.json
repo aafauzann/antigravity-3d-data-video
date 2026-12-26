@@ -1,0 +1,41 @@
+{
+  "title": "Simulasi Konversi Hutan ke Sawit (9:16)",
+  "aspect_ratio": "9:16",
+  "hud": {
+    "scale_unit": "ha",
+    "cumulative_label": "TON CO2 LEPAS",
+    "cumulative_unit": "ton"
+  },
+  "scenes": [
+    {
+      "id": "hook-diorama",
+      "duration_sec": 12,
+      "scale_value": 10,
+      "cumulative_value": 0,
+      "visual_mode": "diorama",
+      "narration": "Mulai dari 10 hektar hutan hujan tropis sebelum dibuka.",
+      "caption": "10 ha hutan tropis",
+      "source": "Placeholder manifest - verifikasi data sebelum render"
+    },
+    {
+      "id": "root-cross-section",
+      "duration_sec": 18,
+      "scale_value": 100,
+      "cumulative_value": 45000,
+      "visual_mode": "cross_section",
+      "narration": "Perbandingan kedalaman akar dan retensi air tanah.",
+      "caption": "Penampang akar & tanah",
+      "source": "Placeholder manifest - verifikasi data sebelum render"
+    },
+    {
+      "id": "poll-check",
+      "duration_sec": 10,
+      "scale_value": 1000000,
+      "cumulative_value": 12000000,
+      "visual_mode": "poll_abc",
+      "narration": "Menurutmu faktor mana yang paling menentukan emisi?",
+      "caption": "Kuis A / B / C",
+      "source": "Interactive prompt"
+    }
+  ]
+}
